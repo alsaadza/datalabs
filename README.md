@@ -14,7 +14,7 @@
   </p>
 
   <p>
-    <em>AI-simulated scenarios, running live in your browser. No install. No server. No credit card.</em>
+    <em>AI-simulated scenarios.</em>
   </p>
 </div>
 
