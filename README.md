@@ -3,6 +3,102 @@
 
   <h1>Datalabs</h1>
 
+
+
+<h1>For DSC-4900</h1>
+<p>
+    <strong>This section is human written for Dr. Davis's class. Dr. Davis, if you are reading this, anything after this section is AI Slop which you may also read, but this part is human written. You've been such an awesome professor! Probably one of my favorite professors and I'm not kidding ;)</strong>
+  </p>
+
+
+<p>
+    <strong>Advanced Topics Covered:</strong>
+  </p>
+
+- Database Creation (Amazon RDS, S3 Buckets)
+- Online Database / API Query code (Amazon RDS, S3 Buckets)
+- Amazon Web Services (See Poster!)
+- Simple Website Creation (I don't know if I would call it simple, but it's a website!)
+- Interactive Visualization (Python libraries that support interactivity)
+- Linear Model (Covered lesson)
+- K-Nearest Neighbors (KNN) (Covered lesson, see classification)
+- Cross Validation (Covered lesson, see Validation
+
+
+<p>
+    <strong>..now the meat and potatoes of DataLabs!</strong>
+  </p>
+  <p>
+I uploaded a modified version of 'Datalabs", a non dockerized version that just requires a local server, though there is no access to a database. That way, you don't have to go through all the rigoramole of testing this. I would asking an LLM-based IDE to host it for you.
+  </p>
+
+  <p>
+Username: test@test.com
+Password: Zain20040!
+  </p>
+
+
+  <p>
+Datalabs focuses on certain components of data science. As of now, to make it easy for you, I've only included content that I have learned from your classes. After signing in, click on the "lessons" module on the left sidebar.
+
+Here's a really short overview:
+
+  <p>
+    <strong>Pandas</strong>
+  </p>
+  
+  </p>
+  It's really a very simple, but common data structure in Python. It uses whats called Series and Dataframes. Series are one-dimensional data structures, and DataFrames are two-dimensional (like a table, or an Excel file). This module is pretty much what you'd expect from a DSC 1010 class.
+  <p>
+  <p>
+  
+  </p>
+  
+  
+
+  <p>
+    <strong>Statistical Modeling with ISL</strong>
+  </p>
+  
+  </p>
+  Oh, I remember this book! It's the same one we used in Statistical Modeling. We did examples with these variables: Per market spend across TV, Radio, and Newspaper (thousands of $) and the resulting Sales (thousands of units). 
+  
+  <p>
+  <p>
+  There are Flexible models: low bias, high variance (overfitting) and Rigid models: high bias, low variance (underfitting)
+  <p>
+  Well, there is no correct answer here and this is where context matters. A confusion matrix really matters because you determine which results will lead to the best conclusion! (True Positive, False Positive, Predicted False, False Negative, and True Negative).
+  </p>
+
+
+
+
+
+
+   <p>
+    <strong>Validation</strong>
+  </p>
+  
+  </p>
+You obviously want to verify how well a model generalizes to unseen data. This module goes over how to use just that. For now, it just focuses on cross-validation.
+  
+  <p>
+  <p>
+  These are data visualization libraries on Python. The module goes over how to use them.
+  <p>
+  </p>
+
+
+   <p>
+    <strong>..and a lot more!</strong>
+  </p>
+  
+
+  
+  
+
+---
+
   <p>
     <strong>Learn data science the way it's actually practiced.</strong>
   </p>
